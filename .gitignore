@@ -1,0 +1,6 @@
+﻿runs/
+dataset/
+__pycache__/
+*.pyc
+.venv/
+env/
