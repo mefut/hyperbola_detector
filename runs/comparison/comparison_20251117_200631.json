@@ -1,0 +1,26 @@
+{
+  "YOLOv11n_800": {
+    "num_detections": 2,
+    "avg_confidence": 0.3776944875717163,
+    "inference_time_ms": 10.918199986917898,
+    "model_path": "runs/hyperbola_detector/train_v11n_800_8/weights/best.pt"
+  },
+  "YOLOv11s_800": {
+    "num_detections": 1,
+    "avg_confidence": 0.5857452154159546,
+    "inference_time_ms": 17.443799995817244,
+    "model_path": "runs/hyperbola_detector/train_v11s_800_8/weights/best.pt"
+  },
+  "YOLOv12n_800": {
+    "num_detections": 5,
+    "avg_confidence": 0.42933788895606995,
+    "inference_time_ms": 15.56140001048334,
+    "model_path": "runs/hyperbola_detector/train_v12n_800_8/weights/best.pt"
+  },
+  "YOLOv12s_800": {
+    "num_detections": 2,
+    "avg_confidence": 0.3645831346511841,
+    "inference_time_ms": 22.541699989233166,
+    "model_path": "runs/hyperbola_detector/train_v12s_800_8/weights/best.pt"
+  }
+}
